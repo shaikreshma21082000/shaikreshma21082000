@@ -33,12 +33,12 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shaikreshma21082000/shaikreshma21082000/profilescape-output/stats-dark.svg" />
-  <img src="https://raw.githubusercontent.com/shaikreshma21082000/shaikreshma21082000/profilescape-output/stats-light.svg" alt="GitHub stats: 24 contributions in the last 12 months. All-time: 103 since 2020, Repositories: 47 public, On GitHub: 6 years." width="100%" />
+  <img src="https://raw.githubusercontent.com/shaikreshma21082000/shaikreshma21082000/profilescape-output/stats-light.svg" alt="GitHub stats: 26 contributions in the last 12 months. All-time: 105 since 2020, Repositories: 48 public, On GitHub: 6 years." width="100%" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shaikreshma21082000/shaikreshma21082000/profilescape-output/languages-dark.svg" />
-  <img src="https://raw.githubusercontent.com/shaikreshma21082000/shaikreshma21082000/profilescape-output/languages-light.svg" alt="Most used languages (by code size): Java 43.1%, TypeScript 33.5%, HTML 14.4%, JavaScript 4.5%, CSS 4.0%, Other 0.5%" width="100%" />
+  <img src="https://raw.githubusercontent.com/shaikreshma21082000/shaikreshma21082000/profilescape-output/languages-light.svg" alt="Most used languages (by code size): TypeScript 90.4%, Java 5.2%, JavaScript 1.8%, HTML 1.8%, CSS 0.5%, Other 0.3%" width="100%" />
 </picture>
 
 <!-- profilescape:end -->
