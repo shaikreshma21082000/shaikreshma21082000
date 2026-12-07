@@ -33,7 +33,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shaikreshma21082000/shaikreshma21082000/profilescape-output/stats-dark.svg" />
-  <img src="https://raw.githubusercontent.com/shaikreshma21082000/shaikreshma21082000/profilescape-output/stats-light.svg" alt="GitHub stats: 26 contributions in the last 12 months. All-time: 105 since 2020, Repositories: 48 public, On GitHub: 6 years." width="100%" />
+  <img src="https://raw.githubusercontent.com/shaikreshma21082000/shaikreshma21082000/profilescape-output/stats-light.svg" alt="GitHub stats: 24 contributions in the last 12 months. All-time: 105 since 2020, Repositories: 48 public, On GitHub: 6 years." width="100%" />
 </picture>
 
 <picture>
